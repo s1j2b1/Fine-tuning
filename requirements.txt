@@ -1,0 +1,15 @@
+
+datasets
+torch
+peft
+transformers
+bitsandbytes
+upgrade transformers==4.38.2
+upgrade diffusers==0.27.2
+upgrade accelerate==0.27.2
+upgrade bitsandbytes==0.42.0
+upgrade peft==0.8.2
+upgrade sentence-transformers==2.7.0
+upgrade trl
+upgrade bitsandbytes
+
